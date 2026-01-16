@@ -1,6 +1,7 @@
 package com.example.nofar6;
 
 import android.graphics.Color;
+import android.graphics.Typeface;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -12,7 +13,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
-     int counter;
+     int counter = 0;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -22,8 +23,15 @@ public class MainActivity extends AppCompatActivity {
     public void clickme(View view) {
         Button btn = findViewById(R.id.btn);
         counter++;
-        btn.setText("This is a click number:" + counter);
-        btn.setTextSize(12);
-    }
+        if (counter == 6) {
+            btn.setText("Enough to click. Go to new start!");
+            btn.setTypeface(null, Typeface.BOLD);
+            counter = 0;
 
+        } else {
+            btn.setText("This is click number:" + counter);
+
+
+        }
     }
+}
