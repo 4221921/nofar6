@@ -12,17 +12,18 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
-
+     int counter;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
     }
-    public void clickme (View view) {
+    public void clickme(View view) {
         Button btn = findViewById(R.id.btn);
-        btn.setText("Oh, yea, i've been clicked");
-        btn.setTextColor(Color.YELLOW);
+        counter++;
+        btn.setText("This is a click number:" + counter);
+        btn.setTextSize(12);
+    }
 
     }
-       }
