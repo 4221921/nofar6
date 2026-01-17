@@ -23,13 +23,16 @@ public class MainActivity extends AppCompatActivity {
     public void clickme(View view) {
         Button btn = findViewById(R.id.btn);
         counter++;
-        if (counter == 6) {
-            btn.setText("Enough to click. Go to new start!");
-            btn.setTypeface(null, Typeface.BOLD);
+        if(counter == 7) {
+            btn.setText("BOOM!");
+            btn.setBackgroundColor(Color.MAGENTA);
+            btn.setShadowLayer(5,2,2, Color.BLACK);
+            btn.setTextColor(Color.YELLOW);
             counter = 0;
-
         } else {
             btn.setText("This is click number:" + counter);
+            btn.setBackgroundColor(Color.parseColor("#6200EE"));
+
 
 
         }
